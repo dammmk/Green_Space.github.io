@@ -1,0 +1,23 @@
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Changed from height: 100vh to allow stretching */
+    overflow-y: auto;  /* Changed from hidden to allow scrolling down */
+}
+
+.map-container {
+    width: 100%;
+    background-color: #e5e3df;
+}
+
+/* Give the map an explicit, large height */
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 750px; /* Adjust this number higher or lower to get the perfect size */
+    border: none;
+}
+
+/* Make sure to remove the extra standalone iframe rule at the bottom to avoid conflicts */

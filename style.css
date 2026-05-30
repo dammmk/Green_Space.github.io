@@ -1,0 +1,88 @@
+/* style.css */
+body {
+  background-color: #f4f9f4;
+  padding-top: 70px;
+}
+
+.navbar {
+  background-color: #2e7d32;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1526481280695-3c4691f8f66b?auto=format&fit=crop&q=80&w=1000');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.stat-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #1b5e20;
+  color: white;
+  padding: 40px 0;
+  margin-top: 50px;
+}
+
+.btn-green {
+  background: #2e7d32;
+  color: white;
+  border-radius: 25px;
+  padding: 10px 25px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-green:hover {
+  background: #1b5e20;
+  color: white;
+}
+
+
+nav>div>ul>li>a:hover{
+  font-weight: bold;
+}
+
+nav>div>ul>li>a {
+  font-weight: none;
+}
+.gallery-img {
+  width: 100%;mages so they don't look squished */
+  height: 250px;
+  object-fit: cover;  
+}
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+    url('images\ \(6\).jpg') no-repeat center center/cover;
+  
+  
+  color: #ffffff; 
+}
+
+.hero-section a {
+  display: inline-block;
+  background-color: #2e7d32; 
+  color: #ffffff;
+  padding: 10px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px; 
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+.hero-section a:hover {
+  background-color: #1b5e20;
+}
